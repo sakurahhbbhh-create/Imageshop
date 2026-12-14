@@ -1,0 +1,27 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+dist/
+build/
+_internal/
+*.exe
+*.zip
+.env
+.env.*
+.vscode/
+.idea/
+*.log
+*.tmp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Keep private test photos out of the project root. Public screenshots are in docs/.
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp
+/*.bmp
