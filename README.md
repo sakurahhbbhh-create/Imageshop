@@ -2,7 +2,6 @@
 
 ImageShop 是一款 Windows x64 离线图片工具，支持证件照换底、抠图、裁切、局部遮挡、调色和 JPEG 限量压缩。图片处理在本机完成，无需联网、登录或下载模型。
 
-![ImageShop 主窗口](docs/ImageShop.png)
 
 ## 运行便携版
 
